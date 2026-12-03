@@ -132,3 +132,21 @@
 .case-section-link:hover{color:var(--color-accent)}
 #znooz-ai,#znooz-graphics{scroll-margin-top:88px}
 #znooz-ai:focus,#znooz-graphics:focus{outline:none}
+
+/* New film collections retain the source frame rather than forcing portrait crops. */
+.case-gallery .landscape-film video{aspect-ratio:16/9}
+.case-gallery .video-grid .portrait-film video{aspect-ratio:16/9}
+.case-gallery .video-grid{align-items:start}
+.case-gallery .landscape-film,.case-gallery .video-grid .local-film{max-width:none}
+.source-post{margin-left:20px}
+.case-source-note{padding-block:20px;border-block:1px solid var(--color-rule)}
+.case-source-note p+p{font-size:14px;color:var(--color-muted);margin-top:8px}
+.case-facts:empty{display:none}
+[data-id="vibtra"] .project-image{background:#fff}
+[data-id="vibtra"] .project-image img{object-fit:contain}
+[data-project="vibtra"] .case-cover{background:#fff}
+[data-project="vibtra"] .case-cover img{height:clamp(220px,35vw,440px);object-fit:contain}
+
+.case-gallery .video-grid .portrait-film{grid-column:2;grid-row:span 2}
+.case-gallery .video-grid .portrait-film video{aspect-ratio:9/16;max-height:580px}
+@media(max-width:40rem){.case-gallery .video-grid .portrait-film{grid-column:auto;grid-row:auto;width:100%;max-width:320px;justify-self:center}}
