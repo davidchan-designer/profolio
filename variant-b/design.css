@@ -15,3 +15,20 @@
 @media(max-width:540px){.masthead{padding-top:28px}.masthead .navigation{margin-top:28px}.masthead .introduction{padding-block:28px}}
 
 @media(max-width:540px){.masthead .name{flex-direction:column;align-items:flex-start;justify-content:center;gap:0}}
+
+/* Campaign films share the case's two-column artwork rhythm. */
+.social-film-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 24px;align-items:start}
+.social-film video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:var(--film-ground,#071116)}
+.social-film video:focus-visible{outline:2px solid var(--ink);outline-offset:5px}
+.social-film figcaption{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 16px;font-size:12px;line-height:1.6;padding-top:12px}
+.social-film figcaption a,.post-link,.source-note a{text-decoration:underline;text-underline-offset:4px;display:inline-flex;align-items:center;min-height:44px}
+.film-section .social-film figcaption{color:var(--light)}
+.post-link{font-size:12px;margin-top:12px}
+.source-note{margin-top:28px;padding-block:16px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:12px}
+.brand-banner{background:#fff}
+.brand-banner img{width:100%;height:clamp(180px,22vw,300px);object-fit:contain}
+@media(max-width:540px){.social-film-grid{grid-template-columns:minmax(0,1fr);gap:28px}.film-section>.social-film figcaption{padding-inline:20px}.source-note{align-items:start;flex-direction:column;gap:0}}
+
+.social-film-grid .portrait-film{grid-column:2;grid-row:span 2}
+.social-film-grid .portrait-film video{aspect-ratio:9/16;max-height:580px}
+@media(max-width:540px){.social-film-grid .portrait-film{grid-column:auto;grid-row:auto;width:100%;max-width:320px;justify-self:center}}
